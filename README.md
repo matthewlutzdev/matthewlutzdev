@@ -5,7 +5,7 @@
   <img src="images/hello-light.png" width="100%" alt="Hi, I’m Matt. I build tools for a web that people and AI now share.">
 </picture>
 
-[**Sentinel**](https://sentinelcaptcha.com) &nbsp;·&nbsp; [**Recap Memory**](https://recapmemory.com)
+[**My website**](https://matthewlutzdev.github.io/matthewlutzdev/) &nbsp;·&nbsp; [**Sentinel**](https://sentinelcaptcha.com) &nbsp;·&nbsp; [**Recap Memory**](https://recapmemory.com)
 
 </div>
 
@@ -18,14 +18,14 @@
 <h3><a href="https://sentinelcaptcha.com">Sentinel</a></h3>
 A CAPTCHA with one slide and no puzzles. Your server checks the result, and it’s free with unlimited checks.
 <br><br>
-<a href="https://sentinelcaptcha.com/demo">Try it</a> · <a href="https://sentinelcaptcha.com/docs">Docs</a> · <a href="https://github.com/deafbi/sentinel-captcha">Code to add it</a>
+<a href="https://sentinelcaptcha.com/demo">Try it</a> · <a href="https://sentinelcaptcha.com/docs">Docs</a> · <a href="https://github.com/matthewlutzdev/sentinel-captcha">Code to add it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://recapmemory.com"><img src="images/graph.webp" width="100%" alt="Recap Memory’s knowledge graph, filled with made-up data"></a>
+<a href="https://recapmemory.com"><img src="images/brain.webp" width="100%" alt="A brain made of thousands of coloured particles above a moving sea of light"></a>
 <h3><a href="https://recapmemory.com">Recap Memory</a></h3>
 One memory for every AI you use. Tell something to one assistant, and the others know it too.
 <br><br>
-<a href="https://recapmemory.com">Start free</a> · <a href="https://recapmemory.com/privacy">Privacy</a> · <a href="https://github.com/deafbi/recap-memory">Examples</a>
+<a href="https://recapmemory.com">Start free</a> · <a href="https://recapmemory.com/privacy">Privacy</a> · <a href="https://github.com/matthewlutzdev/recap-memory">Examples</a>
 </td>
 </tr>
 </table>
@@ -39,10 +39,17 @@ One memory for every AI you use. Tell something to one assistant, and the others
 
 <sub>From my own tests in December 2026, not an independent audit. I also ran 13 kinds of bot through the slider, and 2 still pass. <a href="https://sentinelcaptcha.com/test-results">See every result</a>.</sub>
 
+## What I’m into
+
+- **Telling people from bots**, without making people click on traffic lights
+- **AI that remembers**, so you don’t explain yourself again in every chat
+- **Security.** I attack my own work first, then publish what still gets through
+- **Linux and new tools**
+
 ## Built with
 
 TypeScript · Node.js · React · Next.js · PostgreSQL · Redis
 
 ## Say hello
 
-Question or idea? [Open an issue on Sentinel](https://github.com/deafbi/sentinel-captcha/issues) or [write to Recap Memory](https://recapmemory.com/contact). If one of these saves you time, a star helps other people find it.
+Question or idea? [Open an issue on Sentinel](https://github.com/matthewlutzdev/sentinel-captcha/issues) or [write to Recap Memory](https://recapmemory.com/contact). If one of these saves you time, a star helps other people find it.

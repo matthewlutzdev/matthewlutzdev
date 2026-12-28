@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matt, maker of Sentinel and Recap Memory</title>
+<title>Matthew Lutz, maker of Sentinel and Recap Memory</title>
+<link rel="canonical" href="https://matthewlutzdev.github.io/matthewlutzdev/">
+<meta property="og:title" content="Matthew Lutz, maker of Sentinel and Recap Memory">
+<meta property="og:image" content="https://matthewlutzdev.github.io/matthewlutzdev/images/hello-light.png">
 <meta name="description" content="I build tools for a web that people and AI now share: Sentinel, a CAPTCHA with no puzzles, and Recap Memory, one memory for every AI you use.">
 <meta name="theme-color" content="#0b7a45">
 <link rel="icon" href="images/avatar.png">
@@ -41,6 +44,11 @@ a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--mute)}a:ho
 footer{border-top:1px solid var(--line);padding-top:32px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--mute)}
 @media (max-width:760px){article{grid-template-columns:1fr}article .pic{order:-1}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.live{position:relative;background:#06060b}.live canvas{display:block;width:100%;aspect-ratio:800/478;touch-action:pan-y}.live img{display:none}.no-gl .live canvas{display:none}.no-gl .live img{display:block}
+#pause{position:absolute;right:12px;bottom:12px;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid #ffffff38;background:#06060bb8;color:#f1f3f7;font:500 14px Geist,system-ui,sans-serif;cursor:pointer}
+.list{border-top:1px solid var(--line);padding:clamp(56px,9vw,104px) 0;display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px)}
+.list dl>div{padding:20px 0;border-bottom:1px solid var(--line)}.list dl>div:first-child{padding-top:0}.list dt{font-weight:570;font-size:21px;letter-spacing:-.015em}.list dd{color:var(--mute);margin:4px 0 0}
+@media (max-width:760px){.list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -52,18 +60,29 @@ footer{border-top:1px solid var(--line);padding-top:32px;padding-bottom:56px;dis
 </section>
 <article>
 <div><h2>Sentinel</h2><p>A CAPTCHA with one slide and no puzzles. Your server checks the result, and it’s free with unlimited checks.</p>
-<div class="go"><a href="https://sentinelcaptcha.com/demo">Try Sentinel</a><a href="https://sentinelcaptcha.com/docs">Docs</a><a href="https://github.com/deafbi/sentinel-captcha">Code</a></div></div>
+<div class="go"><a href="https://sentinelcaptcha.com/demo">Try Sentinel</a><a href="https://sentinelcaptcha.com/docs">Docs</a><a href="https://github.com/matthewlutzdev/sentinel-captcha">Code</a></div></div>
 <a class="pic" href="https://sentinelcaptcha.com" tabindex="-1" aria-hidden="true"><img src="images/slide.gif" width="920" height="550" alt=""></a>
 </article>
 <article>
 <div><h2>Recap Memory</h2><p>One memory for every AI you use. Tell something to one assistant, and the others know it too.</p>
-<div class="go"><a href="https://recapmemory.com">Start free</a><a href="https://github.com/deafbi/recap-memory">Examples</a></div></div>
-<a class="pic" href="https://recapmemory.com" tabindex="-1" aria-hidden="true"><img src="images/graph.webp" width="1600" height="956" loading="lazy" alt=""></a>
+<div class="go"><a href="https://recapmemory.com">Start free</a><a href="https://github.com/matthewlutzdev/recap-memory">Examples</a></div></div>
+<div class="pic live"><canvas id="brain" role="img" aria-label="A brain made of thousands of coloured particles above a moving sea of light"></canvas><img src="images/graph.webp" width="1600" height="956" loading="lazy" alt="Recap Memory’s knowledge graph, filled with made-up data"><button id="pause" type="button" hidden>Pause</button></div>
 </article>
+<section class="list"><h2>What I’m into</h2><dl>
+<div><dt>Telling people from bots</dt><dd>Without making people click on traffic lights.</dd></div>
+<div><dt>AI that remembers</dt><dd>So you don’t explain yourself again in every chat.</dd></div>
+<div><dt>Security</dt><dd>I attack my own work first, then publish what still gets through.</dd></div>
+<div><dt>Linux and new tools</dt><dd>Running servers, and trying whatever just came out.</dd></div>
+</dl></section>
+<section class="list"><h2>On my GitHub</h2><dl>
+<div><dt><a href="https://github.com/matthewlutzdev/sentinel-captcha">sentinel-captcha</a></dt><dd>Everything you need to add Sentinel to a site: snippets, SDKs and a WordPress plugin. MIT licensed.</dd></div>
+<div><dt><a href="https://github.com/matthewlutzdev/recap-memory">recap-memory</a></dt><dd>Guides and examples for connecting Claude, ChatGPT, Cursor and more.</dd></div>
+</dl></section>
 <section class="fact"><strong>384,440</strong>
 <p><b>That’s how many attack requests I sent at Sentinel’s own API. None got through.</b> I also ran 13 kinds of bot through the slider, and 2 still pass. These are my own tests, not an independent audit. <a href="https://sentinelcaptcha.com/test-results">See every result</a>.</p></section>
 </main>
-<footer><a href="https://github.com/deafbi">GitHub</a><a href="https://sentinelcaptcha.com">Sentinel</a><a href="https://recapmemory.com/contact">Contact</a></footer>
+<footer><a href="https://github.com/matthewlutzdev">GitHub</a><a href="https://sentinelcaptcha.com">Sentinel</a><a href="https://recapmemory.com/contact">Contact</a></footer>
+<script src="site/brain.js"></script>
 <script>
 (()=>{const h=document.querySelector('.hi'),t=h.querySelector('span');let s=null,x=0,moved=false;const m=()=>h.clientWidth-66,
 set=v=>{x=Math.max(0,Math.min(m(),v));h.style.setProperty('--x',x+'px')},
