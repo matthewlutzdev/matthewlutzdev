@@ -5,7 +5,7 @@
   <img src="images/hello-light.png" width="100%" alt="Hi, I’m Matt. I build tools for a web that people and AI now share.">
 </picture>
 
-[**My website**](https://matthewlutzdev.github.io/matthewlutzdev/) &nbsp;·&nbsp; [**Sentinel**](https://sentinelcaptcha.com) &nbsp;·&nbsp; [**Recap Memory**](https://recapmemory.com)
+[**My website**](https://matthewlutzdev.github.io/matthewlutzdev/) &nbsp;·&nbsp; [**Sentinel**](https://sentinelcaptcha.com) &nbsp;·&nbsp; [**Recap Memory**](https://recapmemory.com) &nbsp;·&nbsp; [**Instagram**](https://www.instagram.com/mymatt_08/)
 
 </div>
 
@@ -56,7 +56,7 @@ One memory for every AI you use. Tell something to one assistant, and the others
 
 </div>
 
-I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de).
+I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de). My photos are [on Instagram](https://www.instagram.com/mymatt_08/).
 
 ## Built with
 
