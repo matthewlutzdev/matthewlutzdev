@@ -49,6 +49,18 @@ footer{border-top:1px solid var(--line);padding-top:32px;padding-bottom:56px;dis
 .list{border-top:1px solid var(--line);padding:clamp(56px,9vw,104px) 0;display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px)}
 .list dl>div{padding:20px 0;border-bottom:1px solid var(--line)}.list dl>div:first-child{padding-top:0}.list dt{font-weight:570;font-size:21px;letter-spacing:-.015em}.list dd{color:var(--mute);margin:4px 0 0}
 @media (max-width:760px){.list{grid-template-columns:1fr}}
+.me{border-top:1px solid var(--line);padding:clamp(56px,9vw,104px) 0}
+.me>p{color:var(--mute);max-width:34em;margin:16px 0 32px}
+.me img{display:block;width:100%;height:auto;border-radius:18px}
+.dogs{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,5vw,64px) clamp(16px,3vw,32px);margin-top:clamp(16px,3vw,32px)}
+.dogs figure{min-width:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dogs h3,.parks h3{font-size:28px;font-weight:600;letter-spacing:-.025em;margin-top:20px}.dogs figcaption p{color:var(--mute);margin-top:4px}
+.out{display:grid;grid-template-columns:7fr 5fr;gap:clamp(20px,4vw,56px);align-items:start}
+.out figcaption{color:var(--mute);font-size:16px;margin-top:12px}
+.parks li{list-style:none;padding:20px 0;border-bottom:1px solid var(--line)}.parks ul{padding:0}.parks li:first-child{padding-top:0}.parks a{font-weight:570;font-size:21px;letter-spacing:-.015em}.parks li p{color:var(--mute);margin-top:4px}
+.parks figure{margin-top:28px}.parks img{aspect-ratio:3/2;object-fit:cover;object-position:50% 72%}.tune p{color:var(--mute)}
+.tune{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}.tune p{margin:12px 0 0}.tune .go a{white-space:nowrap}
+@media (max-width:760px){.out{grid-template-columns:1fr}.pair{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -78,12 +90,25 @@ footer{border-top:1px solid var(--line);padding-top:32px;padding-bottom:56px;dis
 <div><dt><a href="https://github.com/matthewlutzdev/sentinel-captcha">sentinel-captcha</a></dt><dd>Everything you need to add Sentinel to a site: snippets, SDKs and a WordPress plugin. MIT licensed.</dd></div>
 <div><dt><a href="https://github.com/matthewlutzdev/recap-memory">recap-memory</a></dt><dd>Guides and examples for connecting Claude, ChatGPT, Cursor and more.</dd></div>
 </dl></section>
+<section class="me"><h2>Meet Rocky and Leni</h2><p>My two dogs, and the best reason to step away from the keyboard.</p>
+<img src="images/me/both.webp" width="1600" height="865" loading="lazy" alt="Rocky and Leni sitting side by side in a field, both looking to the right with their mouths open">
+<div class="dogs">
+<figure><div class="pair"><img src="images/me/rocky-ball.webp" width="840" height="1120" loading="lazy" alt="Rocky, a black and tan dog, crouching to play behind a blue ball"><img src="images/me/rocky.webp" width="840" height="1120" loading="lazy" alt="Rocky looking up with orange eyes and tongue out"></div><figcaption><h3>Rocky</h3><p>Around <span data-born="2018">8</span> years old. The blue ball is Rocky’s.</p></figcaption></figure>
+<figure><div class="pair"><img src="images/me/leni-ball.webp" width="840" height="1120" loading="lazy" alt="Leni, a black and white dog, chewing a pink ball between white paws"><img src="images/me/leni.webp" width="840" height="1120" loading="lazy" alt="Leni bowing down over the pink ball"></div><figcaption><h3>Leni</h3><p><span data-born="2024" data-half>2½</span> years old. The pink ball is Leni’s.</p></figcaption></figure>
+</div></section>
+<section class="me"><h2>Outside, with a camera</h2><p>I like walking, exploring and taking pictures of whatever turns up. These are my favorite calm spots in Nebraska.</p>
+<div class="out"><figure><img src="images/me/deer.webp" width="1500" height="1382" loading="lazy" alt="A white-tailed buck standing in dry grass, looking straight at the camera"><figcaption>A buck I met at Chalco Hills.</figcaption></figure>
+<div class="parks"><ul><li><a href="https://outdoornebraska.gov/location/schramm-park/">Schramm Park</a><p>The one I recommend first.</p></li><li><a href="https://outdoornebraska.gov/location/two-rivers/">Two Rivers</a><p>Calm outdoor fun, and good for photography.</p></li><li><a href="https://www.papionrd.org/recreation/trails/">Chalco Hills</a><p>Where the deer picture is from.</p></li></ul>
+<figure><img src="images/me/walk.webp" width="1000" height="1040" loading="lazy" alt="A handful of wildflowers held up in front of a long path at dusk"><figcaption>An evening walk.</figcaption></figure></div></div></section>
+<section class="me tune"><div><h2>I love music</h2><p>Come see what I listen to.</p></div><div class="go"><a href="https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de">Find me on Spotify</a></div></section>
 <section class="fact"><strong>384,440</strong>
 <p><b>That’s how many attack requests I sent at Sentinel’s own API. None got through.</b> I also ran 13 kinds of bot through the slider, and 2 still pass. These are my own tests, not an independent audit. <a href="https://sentinelcaptcha.com/test-results">See every result</a>.</p></section>
 </main>
-<footer><a href="https://github.com/matthewlutzdev">GitHub</a><a href="https://sentinelcaptcha.com">Sentinel</a><a href="https://recapmemory.com/contact">Contact</a></footer>
+<footer><a href="https://github.com/matthewlutzdev">GitHub</a><a href="https://sentinelcaptcha.com">Sentinel</a><a href="https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de">Spotify</a><a href="https://recapmemory.com/contact">Contact</a></footer>
 <script src="site/brain.js"></script>
 <script>
+// Birthdays are in June, so the ages update themselves.
+document.querySelectorAll('[data-born]').forEach(e=>{const n=new Date(),m=(n.getFullYear()-e.dataset.born)*12+n.getMonth()-5;e.textContent=Math.floor(m/12)+('half' in e.dataset&&m%12>=6?'½':'')});
 (()=>{const h=document.querySelector('.hi'),t=h.querySelector('span');let s=null,x=0,moved=false;const m=()=>h.clientWidth-66,
 set=v=>{x=Math.max(0,Math.min(m(),v));h.style.setProperty('--x',x+'px')},
 done=()=>{set(m());h.classList.add('done');t.textContent='Nice to meet you'};

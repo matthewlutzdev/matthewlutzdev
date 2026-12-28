@@ -46,6 +46,19 @@ One memory for every AI you use. Tell something to one assistant, and the others
 - **Security.** I attack my own work first, then publish what still gets through
 - **Linux and new tools**
 
+## Away from the keyboard
+
+<img src="images/me/both.webp" width="100%" alt="Rocky and Leni sitting side by side in a field">
+<table>
+<tr>
+<td width="33%" valign="top"><img src="images/me/rocky-ball.webp" width="100%" alt="Rocky playing with a blue ball"><br><b>Rocky</b> and the blue ball</td>
+<td width="33%" valign="top"><img src="images/me/leni-ball.webp" width="100%" alt="Leni chewing a pink ball"><br><b>Leni</b> and the pink ball</td>
+<td width="34%" valign="top"><img src="images/me/deer.webp" width="100%" alt="A white-tailed buck looking at the camera"><br>A buck I met at <b>Chalco Hills</b></td>
+</tr>
+</table>
+
+I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de).
+
 ## Built with
 
 TypeScript · Node.js · React · Next.js · PostgreSQL · Redis
