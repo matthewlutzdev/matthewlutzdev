@@ -14,14 +14,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sentinelcaptcha.com"><img src="images/slide.gif" width="100%" alt="The Sentinel slider: one slide, then a green tick"></a>
+<a href="https://sentinelcaptcha.com"><img src="images/sentinel.webp" width="100%" alt="The Sentinel slider: one slide, then a green tick"></a>
 <h3><a href="https://sentinelcaptcha.com">Sentinel</a></h3>
 A CAPTCHA with one slide and no puzzles. Your server checks the result, and it’s free with unlimited checks.
 <br><br>
 <a href="https://sentinelcaptcha.com/demo">Try it</a> · <a href="https://sentinelcaptcha.com/docs">Docs</a> · <a href="https://github.com/matthewlutzdev/sentinel-captcha">Code to add it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://recapmemory.com"><img src="images/brain.webp" width="100%" alt="A brain made of thousands of coloured particles above a moving sea of light"></a>
+<a href="https://recapmemory.com"><img src="images/recap.webp" width="100%" alt="A brain made of thousands of coloured particles above a moving sea of light"></a>
 <h3><a href="https://recapmemory.com">Recap Memory</a></h3>
 One memory for every AI you use. Tell something to one assistant, and the others know it too.
 <br><br>
@@ -48,14 +48,13 @@ One memory for every AI you use. Tell something to one assistant, and the others
 
 ## Away from the keyboard
 
-<img src="images/me/both.webp" width="100%" alt="Rocky and Leni sitting side by side in a field">
-<table>
-<tr>
-<td width="33%" valign="top"><img src="images/me/rocky-ball.webp" width="100%" alt="Rocky playing with a blue ball"><br><b>Rocky</b> and the blue ball</td>
-<td width="33%" valign="top"><img src="images/me/leni-ball.webp" width="100%" alt="Leni chewing a pink ball"><br><b>Leni</b> and the pink ball</td>
-<td width="34%" valign="top"><img src="images/me/deer.webp" width="100%" alt="A white-tailed buck looking at the camera"><br>A buck I met at <b>Chalco Hills</b></td>
-</tr>
-</table>
+<a href="https://matthewlutzdev.github.io/matthewlutzdev/#dogs"><img src="images/scrapbook.webp" width="100%" alt="A scrapbook: Rocky and Leni side by side in a field, Rocky with a blue ball, Leni chewing a pink ball, a buck at Chalco Hills, and wildflowers on an evening walk"></a>
+
+<div align="center">
+
+🐾 **[Throw Rocky and Leni a ball](https://matthewlutzdev.github.io/matthewlutzdev/#dogs)** 🐾
+
+</div>
 
 I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de).
 
