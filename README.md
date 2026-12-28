@@ -48,15 +48,9 @@ One memory for every AI you use. Tell something to one assistant, and the others
 
 ## Away from the keyboard
 
-<a href="https://matthewlutzdev.github.io/matthewlutzdev/#dogs"><img src="images/scrapbook.webp" width="100%" alt="A scrapbook: Rocky and Leni side by side in a field, Rocky with a blue ball, Leni chewing a pink ball, a buck at Chalco Hills, and wildflowers on an evening walk"></a>
+<a href="https://matthewlutzdev.github.io/matthewlutzdev/#dogs"><img src="images/dogs.webp" width="100%" alt="Rocky and Leni side by side in a field, then Rocky, Leni with a ball, a buck at Chalco Hills, and an evening walk"></a>
 
-<div align="center">
-
-🐾 **[Throw Rocky and Leni a ball](https://matthewlutzdev.github.io/matthewlutzdev/#dogs)** 🐾
-
-</div>
-
-I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de). My photos are [on Instagram](https://www.instagram.com/mymatt_08/).
+My dogs, Rocky and Leni. I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de). My photos are [on Instagram](https://www.instagram.com/mymatt_08/).
 
 ## Built with
 
