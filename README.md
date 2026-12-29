@@ -5,7 +5,7 @@
   <img src="images/hello-light.png" width="100%" alt="Hi, I’m Matt. I build tools for a web that people and AI now share.">
 </picture>
 
-[**My website**](https://matthewlutzdev.github.io/matthewlutzdev/) &nbsp;·&nbsp; [**Sentinel**](https://sentinelcaptcha.com) &nbsp;·&nbsp; [**Recap Memory**](https://recapmemory.com) &nbsp;·&nbsp; [**Instagram**](https://www.instagram.com/mymatt_08/)
+[**My website**](https://matt-lutz.com/) &nbsp;·&nbsp; [**Sentinel**](https://sentinelcaptcha.com) &nbsp;·&nbsp; [**Recap Memory**](https://recapmemory.com) &nbsp;·&nbsp; [**Cosmos**](https://matthewlutzdev.github.io/cosmos/) &nbsp;·&nbsp; [**Email**](mailto:root@matt-lutz.com) &nbsp;·&nbsp; [**Instagram**](https://www.instagram.com/mymatt_08/)
 
 </div>
 
@@ -28,6 +28,15 @@ One memory for every AI you use. Tell something to one assistant, and the others
 <a href="https://recapmemory.com">Start free</a> · <a href="https://recapmemory.com/privacy">Privacy</a> · <a href="https://github.com/matthewlutzdev/recap-memory">Examples</a>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://matthewlutzdev.github.io/cosmos/"><img src="images/cosmos.webp" width="100%" alt="Cosmos: the words This is old light over orange cliffs of gas and dust under a deep blue sky full of stars"></a>
+<h3><a href="https://matthewlutzdev.github.io/cosmos/">Cosmos</a></h3>
+Every picture of space is a picture of the past. Travel from the Moon to the deep field, and see how old the light in each one is.
+<br><br>
+<a href="https://matthewlutzdev.github.io/cosmos/">Open it</a> · <a href="https://matthewlutzdev.github.io/cosmos/#you">Find your star</a> · <a href="https://github.com/matthewlutzdev/cosmos">Code</a>
+</td>
+</tr>
 </table>
 
 ## In numbers
@@ -48,7 +57,7 @@ One memory for every AI you use. Tell something to one assistant, and the others
 
 ## Away from the keyboard
 
-<a href="https://matthewlutzdev.github.io/matthewlutzdev/#dogs"><img src="images/dogs.webp" width="100%" alt="Rocky and Leni side by side in a field, then Rocky, Leni with a ball, a buck at Chalco Hills, and an evening walk"></a>
+<a href="https://matt-lutz.com/#dogs"><img src="images/dogs.webp" width="100%" alt="Rocky and Leni side by side in a field, then Rocky, Leni with a ball, a buck at Chalco Hills, and an evening walk"></a>
 
 My dogs, Rocky and Leni. I like walking, nature and photography. For somewhere calm in Nebraska, try [Schramm Park](https://outdoornebraska.gov/location/schramm-park/), [Two Rivers](https://outdoornebraska.gov/location/two-rivers/) or [Chalco Hills](https://www.papionrd.org/recreation/trails/). I love music too: [find me on Spotify](https://open.spotify.com/user/31t4elfekba4lcuvze7g6wpzu2de). My photos are [on Instagram](https://www.instagram.com/mymatt_08/).
 
@@ -58,4 +67,4 @@ TypeScript · Node.js · React · Next.js · PostgreSQL · Redis
 
 ## Say hello
 
-Question or idea? [Open an issue on Sentinel](https://github.com/matthewlutzdev/sentinel-captcha/issues) or [write to Recap Memory](https://recapmemory.com/contact). If one of these saves you time, a star helps other people find it.
+Write to [root@matt-lutz.com](mailto:root@matt-lutz.com), [open an issue on Sentinel](https://github.com/matthewlutzdev/sentinel-captcha/issues) or [write to Recap Memory](https://recapmemory.com/contact). If one of these saves you time, a star helps other people find it.
